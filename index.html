@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blood Donation Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+
+                <i class="bi bi-heart-pulse-fill"></i>
+
+                Blood Donation
+
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="search.html">Search</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="request.html">Blood Request</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <!-- Floating Blood Drops -->
+
+        <div class="blood-drop blood1"></div>
+        <div class="blood-drop blood2"></div>
+        <div class="blood-drop blood3"></div>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Left Side -->
+
+                <div class="col-lg-6">
+
+                    <h1>
+
+                        Donate Blood <br>
+
+                        Save Lives ❤️
+
+                    </h1>
+
+                    <p>
+
+                        Every blood donor is a real hero.
+
+                        One blood donation can save up to three lives.
+
+                        Join our Blood Donation Management System
+
+                        and help patients in need.
+
+                    </p>
+
+                    <a href="register.html" class="btn btn-light btn-lg me-3">
+
+                        Register Donor
+
+                    </a>
+
+                    <a href="search.html" class="btn btn-outline-light btn-lg">
+
+                        Search Donor
+
+                    </a>
+
+                </div>
+
+                <!-- Right Side -->
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966487.png"
+                        class="img-fluid hero-img"
+                        alt="Blood Donation">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="container py-5">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card stat-card">
+
+                    <h1 id="donorCount">0</h1>
+
+                    <h5>Total Donors</h5>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card stat-card">
+
+                    <h1>8</h1>
+
+                    <h5>Blood Groups</h5>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card stat-card">
+
+                    <h1 id="requestCount">0</h1>
+
+                    <h5>Blood Requests</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WHY DONATE ================= -->
+
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+
+            <h2>Why Donate Blood?</h2>
+
+            <p class="text-muted">
+
+                Blood donation is a simple act that can save lives.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card feature-card">
+
+                    <i class="bi bi-heart-fill display-3 text-danger"></i>
+
+                    <h4 class="mt-3">
+
+                        Save Lives
+
+                    </h4>
+
+                    <p>
+
+                        One blood donation can save up to three lives.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card feature-card">
+
+                    <i class="bi bi-hospital display-3 text-danger"></i>
+
+                    <h4 class="mt-3">
+
+                        Help Hospitals
+
+                    </h4>
+
+                    <p>
+
+                        Blood is needed daily for surgeries and emergencies.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card feature-card">
+
+                    <i class="bi bi-people-fill display-3 text-danger"></i>
+
+                    <h4 class="mt-3">
+
+                        Support Community
+
+                    </h4>
+
+                    <p>
+
+                        Become a hero and help families in difficult times.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ======= PART 2 YAHAN SE START HOGA ======= -->
+     <!-- ================= BLOOD GROUPS ================= -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2>Available Blood Groups</h2>
+
+        <p class="text-muted">
+
+            Find blood donors easily according to their blood group.
+
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>A+</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>A-</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>B+</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>B-</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>AB+</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>AB-</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>O+</h3>
+                <p>Available Donors</p>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+            <div class="blood-card">
+                <h3>O-</h3>
+                <p>Universal Donor</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CALL TO ACTION ================= -->
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <h2>Become a Hero Today ❤️</h2>
+
+        <p class="mt-3">
+
+            Every blood donation can save up to three lives.
+            Register yourself today and help someone in need.
+
+        </p>
+
+        <a href="register.html" class="btn btn-light btn-lg mt-4">
+
+            Register Now
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-6">
+
+                <h4>
+                    <i class="bi bi-heart-pulse-fill"></i>
+                    Blood Donation
+                </h4>
+
+                <p>
+
+                    Blood Donation Management System helps connect
+                    blood donors with patients quickly and efficiently.
+
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h5>Quick Links</h5>
+
+                <ul class="list-unstyled">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="register.html">Register</a>
+                    </li>
+
+                    <li>
+                        <a href="search.html">Search</a>
+                    </li>
+
+                    <li>
+                        <a href="request.html">Blood Request</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h5>Contact</h5>
+
+                <p>
+
+                    📧 blood@gmail.com
+
+                </p>
+
+                <p>
+
+                    📞 +92 300 1234567
+
+                </p>
+
+                <p>
+
+                    📍 Karachi, Pakistan
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center">
+
+            <p>
+
+                © 2026 Blood Donation Management System
+
+            </p>
+
+            <p>
+
+                Developed by Haseeb ❤️
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- External JS -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

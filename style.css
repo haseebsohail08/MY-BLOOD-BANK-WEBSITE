@@ -1,0 +1,522 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    background:linear-gradient(90deg,#c1121f,#e63946);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffe066 !important;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff4d4d,#b30000);
+
+    color:white;
+
+    padding:60px 0;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    line-height:35px;
+
+    margin-bottom:30px;
+
+}
+
+.hero-img{
+
+    width:90%;
+
+    animation:float 3s ease-in-out infinite;
+
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    border-radius:50px;
+
+    padding:12px 35px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn-light{
+
+    color:#c1121f;
+
+}
+
+.btn-light:hover{
+
+    background:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+.btn-outline-light:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.stat-card{
+
+    padding:40px;
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+    background:white;
+
+}
+
+.stat-card h1{
+
+    color:#c1121f;
+
+    font-size:55px;
+
+    font-weight:700;
+
+}
+
+.feature-card{
+
+    text-align:center;
+
+    padding:40px 25px;
+
+    margin-bottom:30px;
+
+}
+
+.feature-card i{
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+h2{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    color:#c1121f;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    background:#c1121f;
+
+    color:white;
+
+    padding:30px;
+
+    margin-top:50px;
+
+}
+
+footer p{
+
+    margin:5px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+.hero{
+
+text-align:center;
+
+padding-top:100px;
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:30px;
+
+}
+
+.hero-img{
+
+margin-top:40px;
+
+width:75%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.btn{
+
+display:block;
+
+margin-bottom:15px;
+
+}
+
+}
+/*=========================
+BLOOD GROUP CARDS
+==========================*/
+
+.blood-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.blood-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#c1121f;
+
+    color:white;
+
+}
+
+.blood-card h3{
+
+    font-size:40px;
+
+    color:#c1121f;
+
+    font-weight:700;
+
+}
+
+.blood-card:hover h3{
+
+    color:white;
+
+}
+
+/*=========================
+CALL TO ACTION
+==========================*/
+
+.cta-section{
+
+    background:linear-gradient(135deg,#c1121f,#780000);
+
+    color:white;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+.cta-section h2{
+
+    color:white;
+
+    font-size:45px;
+
+}
+
+.cta-section p{
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+/* ==========================
+   FLOATING BLOOD DROPS
+========================== */
+
+.hero{
+    position: relative;
+    overflow: hidden;
+}
+
+.blood-drop{
+    position:absolute;
+    width:25px;
+    height:35px;
+    background:#ffccd5;
+    border-radius:50% 50% 50% 0;
+    transform:rotate(-45deg);
+    opacity:.25;
+    animation:dropMove 7s infinite linear;
+}
+
+.blood1{
+    top:10%;
+    left:10%;
+}
+
+.blood2{
+    top:55%;
+    right:12%;
+    animation-delay:2s;
+}
+
+.blood3{
+    top:25%;
+    right:35%;
+    animation-delay:4s;
+}
+
+@keyframes dropMove{
+
+0%{
+
+transform:translateY(0) rotate(-45deg);
+
+}
+
+50%{
+
+transform:translateY(-25px) rotate(-45deg);
+
+}
+
+100%{
+
+transform:translateY(0) rotate(-45deg);
+
+}
+
+}
+/*==========================
+REGISTER PAGE
+==========================*/
+
+#donorForm{
+
+margin-top:20px;
+
+}
+
+.form-control,
+.form-select{
+
+height:55px;
+
+border-radius:12px;
+
+border:2px solid #ddd;
+
+transition:.3s;
+
+box-shadow:none;
+
+}
+
+textarea.form-control{
+
+height:auto;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+border-color:#c1121f;
+
+box-shadow:0 0 15px rgba(193,18,31,.2);
+
+}
+
+label{
+
+font-weight:600;
+
+margin-bottom:8px;
+
+}
+
+#donorForm .btn{
+
+padding:15px 45px;
+
+font-size:20px;
+
+border-radius:50px;
+
+transition:.3s;
+
+}
+
+#donorForm .btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(193,18,31,.3);
+
+}
+
+.shadow-lg{
+
+border-radius:25px;
+
+}
